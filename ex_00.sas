@@ -46,11 +46,12 @@ Mickey     Raymond         1412
 Jack       Chance          4425
 Patrick    O'Malley        4118      164
 ;
-proc sql;
+PROC SQL;
 title 'Bowling Averages from League1';
 select * from league1;
 title 'Bowling Averages from League2';
 select * from league2;
+QUIT;
 
 PROC SQL;
 SELECT COALESCE(League1.Fullname,CAT(League2.FirstName, League2.Lastname)) AS Name,
