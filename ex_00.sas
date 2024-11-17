@@ -28,7 +28,7 @@ QUIT;
 
 /* Coalesce Leagues */
 
-data league1;
+/*data league1;
 input @1 Fullname $20. @21 Bowler $4. @29 AvgScore 3.;
 cards;
 Alexander Delarge   4224    164
@@ -45,7 +45,8 @@ Mickey     Raymond         1412
                            4264      174
 Jack       Chance          4425
 Patrick    O'Malley        4118      164
-;
+; */
+
 PROC SQL;
 title 'Bowling Averages from League1';
 select * from league1;
