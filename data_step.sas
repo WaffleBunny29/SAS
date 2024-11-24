@@ -40,4 +40,31 @@ DATA random_data;
 ;
 RUN;
 
+/*----------------------------------------*/
+data example;
+    x = 42;      /* Numeric variable */
+    y = 'Hello'; /* Character variable */
+    
+	num_type  = vtype(y);
+	put num_type;
+run;
 
+/*----------------------------------------*/
+data animals;
+    input animal $10.;
+    datalines;
+cat
+dog
+potato
+cat
+;
+
+data animals_capitalized;
+    set animals;
+    /* Capitalize the letter 'a' in 'cat' */
+    if animal = 'cat' then 
+        animal = translate(animal, 'A', 'a'); /* Replace 'a' with 'A' */
+run;
+
+proc print data=animals_capitalized;
+run;
