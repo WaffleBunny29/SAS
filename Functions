@@ -1,0 +1,148 @@
+Numeric Functions
+  SUM: Adds values. Automatically ignores missing values.
+  Example: total = sum(x, y, z);
+
+  MEAN: Computes the mean of numeric values, ignoring missing values.
+  Example: average = mean(x, y, z);
+  
+  ROUND: Rounds a number to a specified number of decimal places.
+  Example: rounded_value = round(x, 0.01);
+  
+  ABS: Returns the absolute value of a number.
+  Example: abs_value = abs(x);
+  
+  FLOOR: Returns the largest integer less than or equal to the given number.
+  Example: floored_value = floor(x);
+  
+  CEIL: Returns the smallest integer greater than or equal to the given number.
+  Example: ceiled_value = ceil(x);
+  
+  INT: Returns the integer portion of a number.
+  Example: int_value = int(x);
+  
+  MOD: Returns the remainder of a division operation.
+  Example: remainder = mod(x, y);
+
+  SQRT: Returns the square root of a number.
+  Example: sqrt_value = sqrt(x);
+
+  LOG: Computes the natural logarithm of a number.
+  Example: log_value = log(x);
+
+  EXPO: Computes the exponential (e^x) of a number.
+  Example: exp_value = exp(x);
+
+  N: Returns the numeric value of a variable, and returns 0 for missing values.
+  Example: num_value = n(x);
+
+  MISSING: Returns true (1) if the argument is missing.
+  Example: if missing(x) then ...
+
+Time Functions
+
+  TODAY: Returns the current date as a SAS date value.
+  Example: current_date = today();
+
+  DATE: Returns the current date value.
+  Example: current_date = date();
+
+  TIME: Returns the current time as a SAS time value.
+  Example: current_time = time();
+
+  DATETIME: Returns the current date and time.
+  Example: current_datetime = datetime();
+
+  YEAR: Extracts the year from a SAS date value.
+  Example: year_value = year(date_column);
+
+  MONTH: Extracts the month from a SAS date value.
+  Example: month_value = month(date_column);
+
+  DAY: Extracts the day from a SAS date value.
+  Example: day_value = day(date_column);
+
+  HOUR: Extracts the hour from a SAS time value.
+  Example: hour_value = hour(time_column);
+
+  MINUTE: Extracts the minute from a SAS time value.
+  Example: minute_value = minute(time_column);
+
+  SECOND: Extracts the second from a SAS time value.
+  Example: second_value = second(time_column);
+
+  DATEPART: Extracts the date portion from a datetime value.
+  Example: date_value = datepart(datetime_column);
+
+  TIMEPART: Extracts the time portion from a datetime value.
+  Example: time_value = timepart(datetime_column);
+
+  INTNX: Advances a date or time by a specified interval.
+  Example: next_month = intnx('month', today(), 1);
+
+  INTCK: Calculates the number of intervals between two date or time values.
+  Example: months_between = intck('month', start_date, end_date);
+
+  MDY: Converts month, day, and year values into a SAS date.
+  Example: sas_date = mdy(month, day, year);
+
+  TIMEVAL: Converts hours, minutes, and seconds into a SAS time value.
+  Example: sas_time = timeval(hour, minute, second);
+
+String Functions
+
+  UPCASE: Converts a string to uppercase.
+  Example: upper_string = upcase(name);
+
+  LOWCASE: Converts a string to lowercase.
+  Example: lower_string = lowcase(name);
+
+  TRIM: Removes trailing spaces from a string.
+  Example: trimmed_string = trim(name);
+
+  LEFT: Removes leading spaces from a string.
+  Example: left_string = left(name);
+
+  RIGHT: Adds leading spaces to a string to right-align it.
+  Example: right_string = right(name);
+
+  SUBSTR: Extracts a substring from a string.
+  Example: substring = substr(name, 2, 3);
+
+  SCAN: Extracts a word from a string based on delimiters.
+  Example: word = scan(address, 1, ',');
+
+  TRANSLATE: Replaces characters in a string.
+  Example: new_string = translate(name, 'A', 'a');
+
+  COMPRESS: Removes specified characters or spaces from a string.
+  Example: compressed_string = compress(name, 'aeiou');
+
+  TRIMN: Removes both leading and trailing spaces from a string.
+  Example: trimmed_string = trimn(name);
+
+  CAT: Concatenates multiple strings into one.
+  Example: full_name = cat(first_name, ' ', last_name);
+
+  CATS: Concatenates multiple strings into one and removes leading/trailing spaces.
+  Example: full_name = cats(first_name, ' ', last_name);
+  
+  CATT: Concatenates multiple strings and removes trailing spaces.
+  Example: full_name = catt(first_name, ' ', last_name);
+
+  INDEX: Finds the position of a substring within a string.
+  Example: position = index(name, 'John');
+
+  SUBSTRN: Extracts a substring with proper handling of missing values.
+  Example: new_string = substrn(name, 2, 3);
+
+  REVERSE: Reverses the order of characters in a string.
+  Example: reversed_string = reverse(name);
+
+  PRXCHANGE: Performs regular expression-based replacement.
+  Example: new_string = prxchange('s/\d+/X/', 1, string);
+
+  TRANWRD: Replaces all occurrences of a substring in a string.
+  Example: new_string = tranwrd(name, 'cat', 'dog');
+
+  CALL CATS: Removes leading/trailing spaces and concatenates variables efficiently.
+  Example: full_name = call cats(first_name, ' ', last_name);
