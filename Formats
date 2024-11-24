@@ -1,0 +1,53 @@
+Date Formats with Examples
+  DATE9.: 24NOV2024
+  DATE11.: 24-NOV-2024
+  DAY2.: 24
+  DOWNAME9.: Sunday
+  JULDAY5.: 329
+  MMDDYY10.: 11/24/2024
+  MMYY5.: 11/24
+  MONNAME9.: November
+  MONTH2.: 11
+  QTR1.: 4
+  WEEKDATE17.: Sunday, November 24
+  WEEKDATX13.: Sun, Nov 24
+  WEEKDAY1.: 7
+  YEAR4.: 2024
+  YYMM7.: 2024-11
+  YYMMDD10.: 2024-11-24
+  YYMON7.: 2024NOV
+
+Time Formats with Examples
+  HHMM5.: 08:30
+  HOUR2.: 08
+  MMSS5.: 30:45
+  TIME8.: 08:30:45
+  TIMEAMPM8.: 8:30 AM
+
+Datetime Formats with Examples
+  B8601DT19.: 2024-11-24T08:30:45
+  DATETIME18.: 24NOV2024:08:30:45
+  DTDATE9.: 24NOV2024
+  DTMONYY7.: NOV2024
+  DTWKDATX18.: Sun, Nov 24 2024
+  DTYEAR4.: 2024
+  E8601DT19.: 2024-11-24T08:30:45
+
+Numeric Formats
+  BESTw.: 123456
+  COMMAw.: 1,234,567
+  DOLLARw.: $1,234,567.00
+  PERCENTw.: 23%
+  F w.d.: 123.45
+  INF w.d.: Infinity
+  SCI w.d.: 1.23E5
+  SIGN w.d.: +123.45
+  W.: 123
+Character Formats
+  $CHARw.: HELLO
+  $UPCASEw.: HELLO (converts the string to uppercase)
+  $QUOTEw.: "HELLO"
+  $EXPLICITw.: 'HELLO' (puts explicit single quotes around the string)
+  $HEXw.: 48656C6C6F (hexadecimal representation of a string)
+  $HEX2w.: 48656C6C6F (hexadecimal, but for shorter strings)
+
