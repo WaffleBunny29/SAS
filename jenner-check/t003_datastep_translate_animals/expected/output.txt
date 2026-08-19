@@ -1,0 +1,8 @@
+
+  Obs  animal
+-----  ------
+    1  cAt
+    2  dog
+    3  potato
+    4  cAt
+

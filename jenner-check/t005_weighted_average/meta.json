@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_weighted_average",
+  "source_file": "ex_00.sas",
+  "source_blob_sha": "be4515986f98273ff5354778d8651ccfb929e36f",
+  "source_commit": "8a04db4ec6f60f29d8de44127792ee75429f16d2",
+  "notes": "Weighted Average section: seeded RANUNI/RANNOR sample + PROC SQL subquery/CASE weighted average by gender. Byte-identical to source (seed 135 already deterministic), no substitution needed."
+}

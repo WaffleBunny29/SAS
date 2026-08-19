@@ -1,0 +1,8 @@
+
+stu_id   name  score1
+------  -----  ------
+     1  Alice      88
+     2  Ben        75
+     3  Carla      92
+     4  Dev        60
+

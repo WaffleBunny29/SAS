@@ -1,0 +1,14 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Sample
+
+
+NOTE: Wrote Sample (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Sample
+
+NOTE: PROC PRINT completed: 10 observations printed, 3 variables
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.

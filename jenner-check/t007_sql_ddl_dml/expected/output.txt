@@ -1,0 +1,16 @@
+      DOB
+---------
+01DEC2024
+
+02JAN1999
+
+  Obs     Name  Age  Gender        DOB
+-----  -------  ---  ------  ---------
+    1  Human     20  F       01DEC2024
+    2  Human     30  M               .
+    3  Pokemon    4  ?       02JAN1999
+
+name   age  gender        dob
+-----  ---  ------  ---------
+Human   20  F       01DEC2024
+Human   30  M

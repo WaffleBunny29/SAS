@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_ex00_duplicates",
+  "source_file": "ex_00.sas",
+  "source_blob_sha": "be4515986f98273ff5354778d8651ccfb929e36f",
+  "source_commit": "8a04db4ec6f60f29d8de44127792ee75429f16d2",
+  "notes": "Duplicates section: PROC SQL SELECT DISTINCT. Original read /home/u64083310/Data/score_data_id_dups.xlsx via PROC IMPORT; substituted with inline DATALINES containing duplicate rows matching the evident schema (stu_id/name/score1)."
+}
