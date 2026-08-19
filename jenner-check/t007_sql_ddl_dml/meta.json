@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_sql_ddl_dml",
+  "source_file": "ex_03.sas",
+  "source_blob_sha": "b56bad02134b8e1b9ebf68d2e8c5e02d1c5adc84",
+  "source_commit": "8a04db4ec6f60f29d8de44127792ee75429f16d2",
+  "notes": "PROC SQL CREATE/DESCRIBE/LIKE/INSERT/UPDATE/DELETE walkthrough. One fix: original chained two SET clauses inside a single INSERT INTO statement, which is invalid PROC SQL INSERT syntax; split into two separate INSERT INTO...SET statements (each with one SET clause) so the rest of the walkthrough runs as intended. All other statements unchanged."
+}

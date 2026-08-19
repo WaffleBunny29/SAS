@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_datastep_vtype",
+  "source_file": "data_step.sas",
+  "source_blob_sha": "2ab8af71382eee73fd4dceb816aeb9e1954db5f2",
+  "source_commit": "8a04db4ec6f60f29d8de44127792ee75429f16d2",
+  "notes": "VTYPE() distinguishing a numeric var from a character var. Byte-identical to source, no substitution needed."
+}

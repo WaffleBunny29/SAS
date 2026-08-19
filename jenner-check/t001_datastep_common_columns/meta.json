@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_datastep_common_columns",
+  "source_file": "data_step.sas",
+  "source_blob_sha": "2ab8af71382eee73fd4dceb816aeb9e1954db5f2",
+  "source_commit": "8a04db4ec6f60f29d8de44127792ee75429f16d2",
+  "notes": "PROC CONTENTS/SORT/MERGE to find column names common to two datasets. Original read both via PROC IMPORT from a hardcoded local .xlsx path; substituted with small inline DATALINES using the same column names (stu_id/name/gender/score1-3) the author uses for 'ng'/'g' elsewhere in the repo (ex_00.sas joins)."
+}
